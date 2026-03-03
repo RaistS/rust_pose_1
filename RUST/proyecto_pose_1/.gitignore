@@ -1,0 +1,4 @@
+venv/
+__pycache__/
+*.pyc
+rust_pose_ws/target/
